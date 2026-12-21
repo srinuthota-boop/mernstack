@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Bubbling</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <div class="Container">
+        <h1>Event Bubbling</h1>
+    <div class="parent" onclick="print('Parent clicked!')">
+        parent
+        <div class="child" onclick="print('Child clicked!')">
+            child
+            <div class="grandchild" onclick="print('Grandchild clicked!')">
+            grandchild
+            </div>  
+        </div>
+        </div>
+    </div>
+        <script js src="script.js"></script>
+</body>
+</html>

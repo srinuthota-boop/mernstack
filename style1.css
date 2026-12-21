@@ -1,0 +1,25 @@
+*{
+    box-sizing: border-box;
+}
+
+.container {
+    height: 100vh;
+    width: 100vw;
+    background-color: #f0f0f0;
+    border: 1px solid #000;
+}
+.parent {
+    padding: 50px;
+    background-color: #891212;
+    border: 1px solid #000;
+}
+.child {
+   padding: 40px;
+    background-color: #12ba2e;
+    border: 1px solid #000;
+}
+.grandchild {
+    padding: 30px;
+    background-color: #eee;
+    border: 1px solid #000;
+}
